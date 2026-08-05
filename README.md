@@ -1,7 +1,4 @@
-# E-Commerce Recommender System
-
-# Machine Learning Project | Customer Purchase Prediction
-
+# Machine Learning Project | E-Commerce Recommender System
 # About the Project
 
 This project explores how machine learning can be used to understand and predict customer purchase behaviour in an e-commerce setting. The goal was to build a model that can identify customers who are more likely to make a purchase and to understand which customer behaviours contribute most to that decision.
